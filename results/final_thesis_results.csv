@@ -1,0 +1,10 @@
+instance,objectives,items,improvement,p_value,test,verdict
+250.2,2,250,0.00,1.000,Control,Control
+250.3,3,250,2.54,0.035,MWU,WIN
+250.4,4,250,6.72,0.000,MWU,WIN
+500.2,2,500,7.27,0.049,Ttest,WIN
+500.3,3,500,2.29,0.014,MWU,WIN
+500.4,4,500,3.45,0.000,MWU,WIN
+750.2,2,750,17.21,0.009,Ttest,WIN
+750.3,3,750,1.18,0.136,MWU,Parity
+750.4,4,750,5.06,0.000,MWU,WIN
